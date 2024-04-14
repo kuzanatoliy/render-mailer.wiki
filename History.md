@@ -11,3 +11,7 @@
 [RM-6: update dependencies and minimal node version](https://github.com/kuzanatoliy/render-mailer/issues/6)
 
 [RM-7: add prettier and commitlint configurations and prehooks](https://github.com/kuzanatoliy/render-mailer/issues/7)
+
+[RM-8: configure typescript](https://github.com/kuzanatoliy/render-mailer/issues/8)
+
+[RM-9: configure eslint](https://github.com/kuzanatoliy/render-mailer/issues/9)
