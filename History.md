@@ -8,7 +8,7 @@
 
 [RM-5: add pipelines](https://github.com/kuzanatoliy/render-mailer/issues/5)
 
-[RM-6: update dependencies and minimal node version](https://github.com/kuzanatoliy/render-mailer/issues/6)
+[RM-6: update dependencies and minimal node version](https://github.com/kuzanatoliy/render-mailer/issues/6) - Done
 
 [RM-7: add prettier and commitlint configurations and prehooks](https://github.com/kuzanatoliy/render-mailer/issues/7)
 
