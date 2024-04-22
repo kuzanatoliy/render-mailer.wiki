@@ -14,7 +14,7 @@
 
 [RM-8: configure typescript](https://github.com/kuzanatoliy/render-mailer/issues/8) - Done
 
-[RM-9: configure eslint](https://github.com/kuzanatoliy/render-mailer/issues/9)
+[RM-9: configure eslint](https://github.com/kuzanatoliy/render-mailer/issues/9) - Done
 
 [RM-10: configure cors strategy](https://github.com/kuzanatoliy/render-mailer/issues/13)
 
