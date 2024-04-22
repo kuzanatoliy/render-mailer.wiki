@@ -6,7 +6,7 @@
 
 [RM-4: add swagger documentation](https://github.com/kuzanatoliy/render-mailer/issues/4)
 
-[RM-5: add pipelines](https://github.com/kuzanatoliy/render-mailer/issues/5)
+[RM-5: add pipelines](https://github.com/kuzanatoliy/render-mailer/issues/5) - Done
 
 [RM-6: update dependencies and minimal node version](https://github.com/kuzanatoliy/render-mailer/issues/6) - Done
 
