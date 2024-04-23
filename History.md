@@ -23,4 +23,3 @@
 [RM-12: update message endpoint](https://github.com/kuzanatoliy/render-mailer/issues/18)
 
 [RM-13: unit tests](https://github.com/kuzanatoliy/render-mailer/issues/19)
-
