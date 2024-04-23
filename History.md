@@ -1,6 +1,6 @@
 [RM-1: Transform the project into render-mailer](https://github.com/kuzanatoliy/render-mailer/issues/1) - Done
 
-[RM-2: configure account for getting emails](https://github.com/kuzanatoliy/render-mailer/issues/2)
+[RM-2: configure account for getting emails](https://github.com/kuzanatoliy/render-mailer/issues/2) - Done
 
 [RM-3: implement backend](https://github.com/kuzanatoliy/render-mailer/issues/3) - Done
 
