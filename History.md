@@ -22,6 +22,6 @@
 
 [RM-12: update message endpoint](https://github.com/kuzanatoliy/render-mailer/issues/18) - Done
 
-[RM-13: unit tests](https://github.com/kuzanatoliy/render-mailer/issues/19)
+[RM-13: unit tests](https://github.com/kuzanatoliy/render-mailer/issues/19) - Done
 
 [RM-14: integrate prettier into linter configuration](https://github.com/kuzanatoliy/render-mailer/issues/22)
