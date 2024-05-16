@@ -16,7 +16,7 @@
 
 [RM-9: configure eslint](https://github.com/kuzanatoliy/render-mailer/issues/9) - Done
 
-[RM-10: configure cors strategy](https://github.com/kuzanatoliy/render-mailer/issues/13)
+[RM-10: configure cors strategy](https://github.com/kuzanatoliy/render-mailer/issues/13) - Done
 
 [RM-11: create documentation](https://github.com/kuzanatoliy/render-mailer/issues/14)
 
@@ -25,3 +25,5 @@
 [RM-13: unit tests](https://github.com/kuzanatoliy/render-mailer/issues/19) - Done
 
 [RM-14: integrate prettier into linter configuration](https://github.com/kuzanatoliy/render-mailer/issues/22) - Done
+
+[RM-15: add babel core dependency](https://github.com/kuzanatoliy/render-mailer/issues/26)
