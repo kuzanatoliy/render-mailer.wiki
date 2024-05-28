@@ -4,7 +4,7 @@
 
 [RM-3: implement backend](https://github.com/kuzanatoliy/render-mailer/issues/3) - Done
 
-[RM-4: add postman collection](https://github.com/kuzanatoliy/render-mailer/issues/4)
+[RM-4: add postman collection](https://github.com/kuzanatoliy/render-mailer/issues/4) - Done
 
 [RM-5: add pipelines](https://github.com/kuzanatoliy/render-mailer/issues/5) - Done
 
