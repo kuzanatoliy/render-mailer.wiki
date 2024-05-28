@@ -18,7 +18,7 @@
 
 [RM-10: configure cors strategy](https://github.com/kuzanatoliy/render-mailer/issues/13) - Done
 
-[RM-11: create documentation](https://github.com/kuzanatoliy/render-mailer/issues/14)
+[RM-11: create documentation](https://github.com/kuzanatoliy/render-mailer/issues/14) - Done
 
 [RM-12: update message endpoint](https://github.com/kuzanatoliy/render-mailer/issues/18) - Done
 
