@@ -27,3 +27,5 @@
 [RM-14: integrate prettier into linter configuration](https://github.com/kuzanatoliy/render-mailer/issues/22) - Done
 
 [RM-15: add babel core dependency](https://github.com/kuzanatoliy/render-mailer/issues/26) - Done
+
+[RM-16: migrate project to npm](https://github.com/kuzanatoliy/render-mailer/issues/31)
