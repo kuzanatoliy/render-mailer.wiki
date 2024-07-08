@@ -29,3 +29,5 @@
 [RM-15: add babel core dependency](https://github.com/kuzanatoliy/render-mailer/issues/26) - Done
 
 [RM-16: migrate project to npm](https://github.com/kuzanatoliy/render-mailer/issues/31) - Done
+
+[RM-17: add links to nodejs set up guide and link to nvm set up guide](https://github.com/kuzanatoliy/render-mailer/issues/33)
