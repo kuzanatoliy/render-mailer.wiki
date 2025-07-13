@@ -31,3 +31,5 @@
 [RM-16: migrate project to npm](https://github.com/kuzanatoliy/render-mailer/issues/31) - Done
 
 [RM-17: add links to nodejs set up guide and link to nvm set up guide](https://github.com/kuzanatoliy/render-mailer/issues/33) - Done
+
+[RM-18: stabilize cleaning pipeline](https://github.com/kuzanatoliy/render-mailer/issues/35)
