@@ -33,3 +33,5 @@
 [RM-17: add links to nodejs set up guide and link to nvm set up guide](https://github.com/kuzanatoliy/render-mailer/issues/33) - Done
 
 [RM-18: stabilize cleaning pipeline](https://github.com/kuzanatoliy/render-mailer/issues/35)
+
+[RM-19: update dependecies and use nodejs x22](https://github.com/kuzanatoliy/render-mailer/issues/36)
